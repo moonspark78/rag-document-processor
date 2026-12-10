@@ -27,3 +27,8 @@ Chunking splits documents into smaller pieces for better retrieval.
 
 # Split document
 chunks = split_into_chunks(document, chunk_size=20, overlap=5)
+
+# Display results
+for i, chunk in enumerate(chunks):
+    print(f"\nChunk {i + 1}:")
+    print(chunk)
