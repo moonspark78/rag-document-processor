@@ -1,0 +1,1 @@
+def split_into_chunks(text, chunk_size=100, overlap=20):
