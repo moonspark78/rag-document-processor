@@ -15,3 +15,15 @@ def split_into_chunks(text, chunk_size=100, overlap=20):
         start += chunk_size - overlap
 
     return chunks
+
+# Example document
+document = """
+Large Language Models (LLMs) are AI models trained on large amounts
+of text. They can understand and generate human language.
+RAG combines document retrieval with language generation.
+Chunking splits documents into smaller pieces for better retrieval.
+"""
+
+
+# Split document
+chunks = split_into_chunks(document, chunk_size=20, overlap=5)
